@@ -27,6 +27,8 @@ Documentation has been, by far, the number one most requested improvement to the
 
 ## Developer Tools
 
+### Projects
+
 * Finish and expose lexical-devtools
 * Expose testing utils via public API
 * Improve mobile e2e testing (Android/iOS)
