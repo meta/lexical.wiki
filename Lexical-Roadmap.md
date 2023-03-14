@@ -8,17 +8,18 @@ Moving Lexical to 1.0 is significant from a communications standpoint, as it con
 
 ### Projects
 
-* Schemas
+* Schemas [@acywatson]
     * https://github.com/facebook/lexical/issues/3833
-* Clone/Serialization Changes
+* Clone/Serialization Changes [@acywatson/@EgonBolton]
     * https://github.com/facebook/lexical/pull/3931
     * https://github.com/facebook/lexical/pull/3920
-* Repo Restructure
+* Repo Restructure [@acywatson]
     * https://github.com/facebook/lexical/issues/2791
-* Lists Refactor
+* Lists Refactor [@thegreatercurve]
     * https://github.com/facebook/lexical/issues/2951
-* $insertNodes Refactor
-* React Native Support (just research - don't get too excited)
+* $insertNodes Refactor [@fantactuka]
+* React Native Support [@amyworrall]
+    * (just research - don't get too excited)
 
 ## Documentation
 
