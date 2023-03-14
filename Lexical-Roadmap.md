@@ -27,21 +27,21 @@ Documentation has been, by far, the number one most requested improvement to the
 
 ### Projects
 
-* API
+* API [@acywatson]
     * Explanatory annotations on all public APIs
-* Concepts/Patterns
+* Concepts/Patterns [@acywatson]
     * Identify and address 3-5 top requested
-* Examples
+* Examples [TBD]
     * Isolated examples of features from the playground
 
 ## Developer Tools
 
 ### Projects
 
-* Finish and expose lexical-devtools
-* Expose testing utils via public API
-* Improve mobile e2e testing (Android/iOS)
-* Reduce CI Flakiness (specifically on collab tests)
+* Finish and expose lexical-devtools [TBD]
+* Expose testing utils via public API [@fantactuka]
+* Improve mobile e2e testing (Android/iOS) 
+* Reduce CI Flakiness (specifically on collab tests) [@fantactuka]
     * Move to unit tests where possible
     * Split tests into smaller files (faster execution)
     * Identify and resolve collab failure modes.
