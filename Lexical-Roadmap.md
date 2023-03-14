@@ -18,6 +18,7 @@ Moving Lexical to 1.0 is significant from a communications standpoint, as it con
 * Lists Refactor
     * https://github.com/facebook/lexical/issues/2951
 * $insertNodes Refactor
+* React Native Support (just research - don't get too excited)
 
 ## Documentation
 
